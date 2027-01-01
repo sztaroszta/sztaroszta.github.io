@@ -7,6 +7,7 @@
 
 > **Live Website:** [starosta.app](https://starosta.app/)
 > **Blueprint:** [starosta.app/#about](https://starosta.app/#about)
+> **Ukrainian Profile:** [starosta.app/uk/](https://starosta.app/uk/)
 
 <a href="https://starosta.app/">
   <img src="assets/images/meta/portfolio-social-preview.jpg" alt="Vitalii Starosta Portfolio Preview" width="100%" style="max-width: 850px; border-radius: 8px; margin: 15px 0;">
@@ -33,6 +34,8 @@ This portfolio is engineered natively using **Vanilla HTML, CSS, and JavaScript*
   - **Visuals (Gallery):** A high-performance media grid with custom masonry, dynamic scaling, and an integrated lightbox.
   - **Analytics (Dashboard):** Interactive 3D CSS transformations featuring an Orbit and Carousel view for data visualization.
   - **Strategic Profile (About):** A dedicated layout detailing my professional mandate, strategic stack, and core protocols.
+- **Spotlight Modes & Command Search:** Dedicated fullscreen lightboxes (`#stream-lightbox`, `#registry-lightbox`, `#media-lightbox`, `#dashboard-lightbox`) and an instant `/` Global Command Search across all views.
+- **Bilingual Profile (`EN | UK`):** Dedicated Ukrainian profile edition at [starosta.app/uk/](https://starosta.app/uk/) with bidirectional `hreflang` SEO support.
 - **Advanced State Management:** Maintains complex filter, sort, and layout states across different views.
 - **Premium UI/UX:** Features glassmorphism (frosted glass), custom cursors, contextual tooltips, and fluid CSS animations.
 
@@ -41,7 +44,7 @@ This portfolio is engineered natively using **Vanilla HTML, CSS, and JavaScript*
 This repository acts as the central hub for my open-source projects and publications, including:
 
 - **The AI Atlas:** A directory of 1001 AI tools, platforms, and services.
-- **Python Utilities:** Tools built for macOS, Excel automation, and system administration (e.g., _BM2Excel, MacDirScope, SplitXL, CombineXL, VoidFinder_).
+- **Python Utilities:** Tools built for macOS, Excel automation, AI media workflows, and system administration (e.g., _BM2Excel, MacDirScope, SplitXL, CombineXL, VoidFinder, BGone, NetscapeGen, HexPaint, FolderForge, FinderCustodian, PyCleanse, ShortcutLens, DirUnify_).
 - **Strategic Insights:** Articles on Genetic Algorithms in QA, Euler's Identity in Product Management, and more.
 
 ## 📫 Let's Connect

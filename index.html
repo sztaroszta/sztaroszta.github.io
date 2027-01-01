@@ -28,6 +28,10 @@
     />
     <link rel="canonical" href="https://starosta.app/" />
 
+    <link rel="alternate" hreflang="en" href="https://starosta.app/" />
+    <link rel="alternate" hreflang="uk" href="https://starosta.app/uk/" />
+    <link rel="alternate" hreflang="x-default" href="https://starosta.app/" />
+
 
     <link
       rel="stylesheet"
@@ -105,6 +109,8 @@
     <meta name="theme-color" content="#2b5876" />
 
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="preload"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
@@ -128,27 +134,28 @@
         "@graph": [
           {
             "@type": "WebSite",
-            "@id": "/#website",
+            "@id": "https://starosta.app/#website",
             "url": "https://starosta.app/",
+            "inLanguage": "en",
             "name": "Vitalii Starosta — Product Strategy & Business Intelligence",
             "description": "Driving commercial success through the convergence of Product Management, Business Strategy, and Data Analysis. A portfolio of strategic insights and engineering solutions.",
-            "publisher": { "@id": "/#person" }
+            "publisher": { "@id": "https://starosta.app/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://starosta.app/#profilepage",
+            "url": "https://starosta.app/",
+            "inLanguage": "en",
+            "name": "Vitalii Starosta — Product Strategy & Business Intelligence",
+            "description": "Driving commercial success through the convergence of Product Management, Business Strategy, and Data Analysis. A portfolio of strategic insights and engineering solutions.",
+            "isPartOf": { "@id": "https://starosta.app/#website" },
+            "mainEntity": { "@id": "https://starosta.app/#person" }
           },
           {
             "@type": "Person",
-            "@id": "/#person",
+            "@id": "https://starosta.app/#person",
             "name": "Vitalii Starosta",
-            "alternateName": [
-              "Віталій Староста",
-              "Віталій Іванович Староста",
-              "Виталий Староста",
-              "Vitálij Sztároszta",
-              "Vitalij Sztaroszta",
-              "Vitaly Starosta",
-              "Vitaliy Starosta",
-              "Vitali Starosta"
-            ],
-            "inLanguage": "en",
+            "alternateName": ["Віталій Староста"],
             "knowsLanguage": ["en", "uk-UA", "ru", "hu"],
             "url": "https://starosta.app/",
             "image": "https://starosta.app/assets/images/profile/vitalii-starosta-hq.jpg",
@@ -171,7 +178,7 @@
                 "@type": "Book",
                 "name": "THE AI ATLAS: 1001 Tools, Platforms, and Services Shaping Our Digital Future",
                 "url": "https://www.amazon.com/AI-Atlas-Platforms-Services-Shaping/dp/B0FJ2ZVPQP/",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "genre": "Technology",
                 "description": "The AI revolution is here, but it doesn’t come with a map... until now. Feeling overwhelmed by the dizzying pace of innovation? The AI Atlas is your definitive guide, a meticulously curated directory of 1001 of the most powerful AI tools available today. It features 12 comprehensive chapters designed to help you supercharge your business, unleash creativity, accelerate development, and boost productivity. Whether you are an entrepreneur, creator, developer, or professional, The AI Atlas is the essential toolkit for navigating the age of artificial intelligence. Your journey starts now."
               },
@@ -179,7 +186,7 @@
                 "@type": "SoftwareApplication",
                 "name": "BM2Excel",
                 "url": "https://github.com/sztaroszta/BM2Excel",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "DeveloperTool",
                 "operatingSystem": "Windows, macOS, Linux",
                 "programmingLanguage": "Python",
@@ -194,7 +201,7 @@
                 "@type": "SoftwareApplication",
                 "name": "MacDirScope",
                 "url": "https://github.com/sztaroszta/MacDirScope",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Utilities",
                 "operatingSystem": "macOS",
                 "programmingLanguage": "Python",
@@ -209,7 +216,7 @@
                 "@type": "SoftwareApplication",
                 "name": "SplitXL",
                 "url": "https://github.com/sztaroszta/SplitXL",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Utilities",
                 "description": "A robust utility designed to slice large Excel spreadsheets into smaller, row-based files. It ensures data integrity by perfectly cloning headers, cell styles, and formats into each new chunk."
               },
@@ -217,7 +224,7 @@
                 "@type": "SoftwareApplication",
                 "name": "CombineXL",
                 "url": "https://github.com/sztaroszta/CombineXL",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Utilities",
                 "description": "A Python GUI application for merging multiple Excel files into a single master workbook, meticulously preserving all original cell formatting, styles, and merged regions."
               },
@@ -225,7 +232,7 @@
                 "@type": "SoftwareApplication",
                 "name": "VoidFinder",
                 "url": "https://github.com/sztaroszta/VoidFinder",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Utilities",
                 "operatingSystem": "Windows, macOS, Linux",
                 "programmingLanguage": "Python",
@@ -240,7 +247,7 @@
                 "@type": "SoftwareApplication",
                 "name": "BGone",
                 "url": "https://github.com/sztaroszta/BGone",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Multimedia",
                 "operatingSystem": "Windows, macOS, Linux",
                 "programmingLanguage": "Python",
@@ -255,7 +262,7 @@
                 "@type": "SoftwareApplication",
                 "name": "NetscapeGen",
                 "url": "https://github.com/sztaroszta/NetscapeGen",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Utilities",
                 "operatingSystem": "Windows, macOS, Linux",
                 "programmingLanguage": "Python",
@@ -270,7 +277,7 @@
                 "@type": "SoftwareApplication",
                 "name": "HexPaint",
                 "url": "https://github.com/sztaroszta/HexPaint",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Utilities",
                 "operatingSystem": "Windows, macOS, Linux",
                 "programmingLanguage": "Python",
@@ -285,7 +292,7 @@
                 "@type": "SoftwareApplication",
                 "name": "FolderForge",
                 "url": "https://github.com/sztaroszta/FolderForge",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Utilities",
                 "operatingSystem": "Windows, macOS, Linux",
                 "programmingLanguage": "Python",
@@ -300,7 +307,7 @@
                 "@type": "SoftwareApplication",
                 "name": "FinderCustodian",
                 "url": "https://github.com/sztaroszta/FinderCustodian",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Utilities",
                 "operatingSystem": "macOS",
                 "programmingLanguage": "Python",
@@ -315,7 +322,7 @@
                 "@type": "SoftwareApplication",
                 "name": "PyCleanse",
                 "url": "https://github.com/sztaroszta/PyCleanse",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Utilities",
                 "operatingSystem": "Windows, macOS, Linux",
                 "programmingLanguage": "Python",
@@ -330,7 +337,7 @@
                 "@type": "SoftwareApplication",
                 "name": "ShortcutLens",
                 "url": "https://github.com/sztaroszta/ShortcutLens",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "applicationCategory": "Utilities",
                 "operatingSystem": "macOS",
                 "programmingLanguage": "Python",
@@ -342,11 +349,26 @@
                 "description": "A native macOS desktop utility and workflow intelligence suite engineered to inspect, decode, export, sign, and audit Apple Shortcuts across the entire Apple ecosystem (iOS, iPadOS, macOS)."
               },
               {
+                "@type": "SoftwareApplication",
+                "name": "DirUnify",
+                "url": "https://github.com/sztaroszta/DirUnify",
+                "author": { "@id": "https://starosta.app/#person" },
+                "applicationCategory": "Utilities",
+                "operatingSystem": "Windows, macOS, Linux",
+                "programmingLanguage": "Python",
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "USD"
+                },
+                "description": "A cross-platform (macOS-first) GUI and headless CLI utility built to consolidate one or multiple source directories and files into a single destination directory with non-destructive conflict resolution, dual-engine SHA-256 and openrsync verification, global deduplication, atomic macOS bundle protection, and persistent selective Undo rollback."
+              },
+              {
                 "@type": "Article",
                 "headline": "Bugs Be Gone! How My AI Research is Shaking Up Software Testing with a Dose of Evolution",
                 "url": "https://medium.com/@starosta/ai-genetic-algorithms-test-optimization-e966c6007156",
                 "description": "A deep dive into using AI to automate the testing lifecycle. This research explores how 'survival of the fittest' principles can evolve complex test cases, significantly reducing manual effort and uncovering edge cases that traditional methods miss.",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "publisher": { "@type": "Organization", "name": "Medium" }
               },
               {
@@ -354,7 +376,7 @@
                 "headline": "The Product Manager's Most Beautiful Equation",
                 "url": "https://medium.com/@starosta/euler-for-product-management-dcd640e311bc",
                 "description": "How Euler's Identity, e^(iπ) + 1 = 0, Unlocks the Secret to Building Great Products",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "publisher": { "@type": "Organization", "name": "Medium" }
               },
               {
@@ -362,7 +384,7 @@
                 "headline": "I Analyzed 1001 AI Tools. Here's the Real Problem We're All Facing",
                 "url": "https://medium.com/@starosta/the-ai-atlas-guide-2e93d90daaa6",
                 "description": "The AI revolution isn’t about being replaced by machines. It’s about being outpaced by people who know how to use them. This article explores the new 'digital divide' of tool discovery.",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "publisher": { "@type": "Organization", "name": "Medium" }
               },
               {
@@ -370,7 +392,7 @@
                 "headline": "The AI Atlas: 1001 Tools, Platforms, and Services Shaping Our Digital Future (Story)",
                 "url": "https://medium.com/@starosta/the-ai-atlas-7ecf0edb810e",
                 "description": "The AI Revolution Is Here, and You’re Flying Blind. This article introduces 'The AI Atlas' — a curated map of 1001 tools designed to help you separate the signal from the noise and find exactly what you need to thrive.",
-                "author": { "@id": "/#person" },
+                "author": { "@id": "https://starosta.app/#person" },
                 "publisher": { "@type": "Organization", "name": "Medium" }
               }
             ]
@@ -379,9 +401,9 @@
       }
     </script>
 
-    <link rel="stylesheet" href="style.css?d=2026-08-31&v=1" />
+    <link rel="stylesheet" href="style.css?d=2027-01-01&v=1" />
 
-    <script defer src="script.js?d=2026-08-31&v=1"></script>
+    <script defer src="script.js?d=2027-01-01&v=1"></script>
   </head>
 
   <body>
@@ -743,7 +765,26 @@
       <div class="main-views-wrapper">
 
 
-        <div id="about" class="hidden-view fade-in-up">
+
+        <div id="view-about" class="hidden-view fade-in-up">
+
+          <div class="about-lang-bar">
+            <div
+              class="about-lang-switch"
+              role="navigation"
+              aria-label="Language switcher"
+            >
+              <span class="about-lang-pill active" aria-current="page">EN</span>
+              <a
+                href="/uk/#about"
+                hreflang="uk"
+                lang="uk"
+                class="about-lang-pill"
+                data-tooltip="Українська версія"
+                >UK</a
+              >
+            </div>
+          </div>
           <div class="prism-axis horizontal"></div>
 
 
@@ -948,7 +989,7 @@
 
           <div class="trinity-container">
             <div class="trinity-header">
-              <h1 class="trinity-h1">THE CORE<br /><span>PROTOCOLS.</span></h1>
+              <h2 class="trinity-h1">THE CORE<br /><span>PROTOCOLS.</span></h2>
             </div>
 
             <div class="trinity-grid">
@@ -3576,6 +3617,149 @@
                             ></a>
                             <a
                               href="https://x.com/desspacion/status/2127799349631717611"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              class="card-neu-icon-link"
+                              title="X / Twitter"
+                              ><i class="fa-brands fa-x-twitter"></i
+                            ></a>
+                          </div>
+                          <button
+                            class="card-btn-share"
+                            onclick=""
+                            data-tooltip="Share Project / Copy Link"
+                          >
+                            Share <i class="fa-solid fa-share-nodes"></i>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="card-shell">
+                  <article
+                    id="project-dirunify"
+                    class="card-core card-modern-glass fade-in-up"
+                    data-year="2027"
+                  >
+                    <div class="card-card-modern-glass-inner">
+
+                      <div class="card-card-card-modern-glass-img-box">
+                        <img
+                          src="assets/images/projects/dirunify-thumb.webp"
+                          alt="DirUnify"
+                          class="card-card-modern-glass-img"
+                          onclick="jumpToGallery('dirunify')"
+                          title="View in Gallery"
+                        />
+                      </div>
+
+
+                      <div class="card-card-modern-glass-content">
+
+                        <div class="card-header-row">
+                          <a
+                            href="/#project-dirunify"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="card-title-link"
+                          >
+                            <h3 class="section-title">DirUnify</h3>
+                          </a>
+                          <div
+                            class="card-category-icon code"
+                            data-tooltip="Open Source Project"
+                          >
+                            <i class="fas fa-code"></i>
+                          </div>
+                        </div>
+                        <p
+                          class="project-description"
+                          style="margin-bottom: 20px"
+                        >
+                          Bring scattered folders into one verified home.
+                          Consolidate directories with non-destructive conflict
+                          resolution, dual SHA-256 and openrsync verification,
+                          global deduplication, atomic macOS bundle protection,
+                          and persistent Undo rollback.
+                        </p>
+
+
+                        <span class="card-neu-separator">Available On</span>
+                        <div class="card-neu-links-row">
+                          <a
+                            href="https://github.com/sztaroszta/DirUnify"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="card-btn-pill github"
+                            title="View on GitHub"
+                          >
+                            <i class="fa-brands fa-github"></i> GitHub
+                          </a>
+                          <a
+                            href="https://gitlab.com/sztaroszta/DirUnify"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="card-btn-pill gitlab"
+                            title="View on GitLab"
+                          >
+                            <i class="fa-brands fa-gitlab"></i> GitLab
+                          </a>
+                          <a
+                            href="https://bitbucket.org/sztaroszta/DirUnify"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="card-btn-pill bitbucket"
+                            title="View on Bitbucket"
+                          >
+                            <i class="fa-brands fa-bitbucket"></i> Bitbucket
+                          </a>
+                        </div>
+
+
+                        <span class="card-neu-separator">Project Insights</span>
+                        <div class="card-neu-links-row">
+                          <a
+                            href="https://medium.com/@starosta/dirunify-merge-folders-mac-python-6b02a8489f2e"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="card-btn-pill medium"
+                            title="Read Article on Medium"
+                          >
+                            <svg
+                              style="
+                                width: 1em;
+                                height: 1em;
+                                fill: currentColor;
+                              "
+                              xmlns="http://www.w3.org/2000/svg"
+                              viewBox="0 0 448 512"
+                            >
+                              <path
+                                d="M369.4 32c43.4 0 78.6 35.2 78.6 78.6l0 83.8c-1.9-.1-3.8-.2-5.7-.2l-.4 0c-10 0-22.3 2.4-31.1 6.8-10 4.6-18.7 11.5-26 20.6-11.8 14.6-18.9 34.3-20.6 56.4-.1 .7-.1 1.3-.2 2s-.1 1.2-.1 1.9c-.1 1.2-.1 2.4-.1 3.6 0 1.9-.1 3.8 0 5.8 1.2 50.1 28.2 90.2 76.3 90.2 2.7 0 5.3-.1 7.9-.4l0 20.4c0 43.4-35.2 78.6-78.6 78.6L78.6 480C35.2 480 0 444.8 0 401.4L0 110.6C0 67.2 35.2 32 78.6 32l290.8 0zM82.3 138.9l.3 .1c13.2 3 19.8 7.4 19.8 23.4l0 187.2c0 16-6.7 20.4-19.9 23.4l-.3 .1 0 2.8 52.8 0 0-2.8-.3-.1c-13.2-3-19.9-7.4-19.9-23.4l0-176.3 86.1 202.5 4.9 0 88.6-208.2 0 186.6c-1.1 12.6-7.8 16.5-19.7 19.2l-.3 .1 0 2.7 91.9 0 0-2.7-.3-.1c-11.9-2.7-18.7-6.6-19.9-19.2l-.1-191.8 .1 0c0-16 6.7-20.4 19.9-23.4l.3-.1 0-2.7-72.2 0-67 157.4-67-157.4-77.8 0 0 2.7zM448 340.3c-25.1-7.4-43-35.1-41.2-67.8l0 0 41.1 0 0 67.8zm-6.4-135.6c2.3 0 4.4 .3 6.4 .9l0 57.4-40.2 0c1.5-33.6 13.6-57.9 33.8-58.3z"
+                              />
+                            </svg>
+                            Medium
+                          </a>
+                        </div>
+
+
+                        <span class="card-neu-separator"
+                          >Join the discussion</span
+                        >
+                        <div class="card-neu-footer">
+                          <div class="card-neu-icons">
+                            <a
+                              href="#"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              class="card-neu-icon-link"
+                              title="LinkedIn"
+                              ><i class="fa-brands fa-linkedin"></i
+                            ></a>
+                            <a
+                              href="#"
                               target="_blank"
                               rel="noopener noreferrer"
                               class="card-neu-icon-link"
@@ -6477,6 +6661,67 @@
                     </button>
                   </td>
                 </tr>
+
+                <tr data-year="2027">
+                  <td class="matrix-col-img">
+                    <img
+                      src="assets/images/projects/dirunify-thumb.webp"
+                      alt="DirUnify"
+                      class="matrix-table-img"
+                      onclick="jumpToGallery('dirunify')"
+                      style="cursor: pointer"
+                      title="View in Gallery"
+                    />
+                  </td>
+                  <td class="matrix-col-title">
+                    <a
+                      href="/#project-dirunify"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="matrix-table-title-text"
+                      >DirUnify</a
+                    ><span class="visually-hidden">2027</span>
+                  </td>
+                  <td class="matrix-col-type">
+                    <span class="matrix-type-tag matrix-type-code"
+                      >Open Source</span
+                    >
+                  </td>
+                  <td class="matrix-col-desc">
+                    Cross-platform GUI and CLI utility to merge folders with
+                    conflict protection, dual SHA-256/rsync verification,
+                    deduplication, and Undo rollback.
+                  </td>
+                  <td class="matrix-col-links">
+                    <div class="matrix-links-wrapper">
+                      <a
+                        href="https://medium.com/@starosta/dirunify-merge-folders-mac-python-6b02a8489f2e"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="matrix-link medium"
+                        title="Read Article"
+                        ><i class="fas fa-file-alt"></i
+                      ></a>
+                      <a
+                        href="https://github.com/sztaroszta/DirUnify"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="matrix-link github"
+                        title="Source Code"
+                        ><i class="fas fa-code"></i
+                      ></a>
+                    </div>
+                  </td>
+                  <td class="matrix-col-info">
+                    <button
+                      class="matrix-link jump-btn"
+                      onclick="jumpToCard('project-dirunify')"
+                      title="More Details"
+                    >
+                      <i class="fas fa-arrow-right"></i>
+                    </button>
+                  </td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -6707,7 +6952,7 @@
                     ><i class="fab fa-youtube" title="Watch on YouTube"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#update-imdb-15-years"
                     onclick="jumpToCard('update-imdb-15-years')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -6776,7 +7021,7 @@
                     ><i class="fab fa-youtube" title="Watch on YouTube"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#update-starosta-app-launch"
                     onclick="jumpToCard('update-starosta-app-launch')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -6829,7 +7074,7 @@
                     ><i class="fab fa-linkedin" title="View on LinkedIn"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#update-new-year-2026"
                     onclick="jumpToCard('update-new-year-2026')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -6887,7 +7132,7 @@
                     ><i class="fab fa-youtube" title="Watch on YouTube"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#update-author-milestone"
                     onclick="jumpToCard('update-author-milestone')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -6899,6 +7144,143 @@
             </div>
 
 
+
+
+            <div
+              class="gallery-item gallery-stats-card"
+              data-title="analytics carousel 2026"
+              data-type="stats"
+              data-year="2026"
+            >
+              <div class="gallery-img-wrapper">
+                <div
+                  class="gallery-type-icon-badge gallery-zoom-badge"
+                  title="Click to Expand"
+                >
+                  <i class="fa-solid fa-magnifying-glass-chart"></i>
+                </div>
+                <div class="gallery-type-icon-badge stats" title="Statistics">
+                  <i class="fas fa-chart-pie"></i>
+                </div>
+                <img
+                  src="assets/images/updates/portfolio-analytics-2026-carousel-spotlight-thumb.webp"
+                  data-full-src="assets/images/updates/portfolio-analytics-2026-carousel-spotlight-full.webp"
+                  alt="Portfolio Analytics Carousel Spotlight View 2026"
+                  data-caption="<strong>Carousel Analytics (2026)</strong><br>A Dashboard Spotlight view of the portfolio's interactive Carousel analytics from 2026"
+                  class="gallery-img"
+                  onclick="openLightbox(this)"
+                />
+              </div>
+              <div class="gallery-meta">
+                <div class="gallery-title-row">
+                  <span class="gallery-title-link"
+                    >Carousel Analytics 2026</span
+                  >
+                </div>
+                <div class="gallery-links-row">
+                  <a
+                    href="#analytics-carousel"
+                    class="matrix-link jump-btn"
+                    title="View Analytics (Carousel)"
+                  >
+                    <i class="fas fa-chart-simple"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+
+            <div
+              class="gallery-item gallery-stats-card"
+              data-title="analytics orbit 2026"
+              data-type="stats"
+              data-year="2026"
+            >
+              <div class="gallery-img-wrapper">
+                <div
+                  class="gallery-type-icon-badge gallery-zoom-badge"
+                  title="Click to Expand"
+                >
+                  <i class="fa-solid fa-magnifying-glass-chart"></i>
+                </div>
+                <div class="gallery-type-icon-badge stats" title="Statistics">
+                  <i class="fas fa-chart-pie"></i>
+                </div>
+                <img
+                  src="assets/images/updates/portfolio-analytics-2026-orbit-spotlight-thumb.webp"
+                  data-full-src="assets/images/updates/portfolio-analytics-2026-orbit-spotlight-full.webp"
+                  alt="Portfolio Analytics Orbit Spotlight View 2026"
+                  data-caption="<strong>Orbit Analytics (2026)</strong><br>A Dashboard Spotlight view of the portfolio's interactive Orbit analytics from 2026"
+                  class="gallery-img"
+                  onclick="openLightbox(this)"
+                />
+              </div>
+              <div class="gallery-meta">
+                <div class="gallery-title-row">
+                  <span class="gallery-title-link">Orbit Analytics 2026</span>
+                </div>
+                <div class="gallery-links-row">
+                  <a
+                    href="#analytics-orbit"
+                    class="matrix-link jump-btn"
+                    title="View Analytics (Orbit)"
+                  >
+                    <i class="fas fa-chart-simple"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+
+            <div
+              class="gallery-item gallery-stats-card"
+              data-title="stats overview 2026"
+              data-type="stats"
+              data-year="2026"
+            >
+              <div class="gallery-img-wrapper">
+                <div
+                  class="gallery-type-icon-badge gallery-zoom-badge"
+                  title="Click to Expand"
+                >
+                  <i class="fa-solid fa-magnifying-glass-chart"></i>
+                </div>
+                <div class="gallery-type-icon-badge stats" title="Statistics">
+                  <i class="fas fa-chart-pie"></i>
+                </div>
+                <img
+                  src="assets/images/updates/github-contributions-2026-thumb.webp"
+                  data-full-src="assets/images/updates/github-contributions-2026-full.webp"
+                  alt="GitHub contribution activity and project statistics for 2026"
+                  data-caption="<strong>Contributions Overview (2026)</strong><br>A snapshot of my personal GitHub contribution activity and project statistics for the year 2026"
+                  class="gallery-img"
+                  onclick="openLightbox(this)"
+                />
+              </div>
+              <div class="gallery-meta">
+                <div class="gallery-title-row">
+                  <span class="gallery-title-link">Stats Overview 2026</span>
+                </div>
+                <div class="gallery-links-row">
+                  <a
+                    href="https://github.com/sztaroszta?tab=overview&from=2026-01-01&to=2026-12-31"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="matrix-link github"
+                    title="View on GitHub"
+                  >
+                    <i class="fab fa-github"></i>
+                  </a>
+                  <a
+                    href="#analytics"
+                    class="matrix-link jump-btn"
+                    title="Explore Interactive Analytics"
+                  >
+                    <i class="fas fa-chart-simple"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
 
 
             <div
@@ -7005,7 +7387,6 @@
                 <img
                   src="assets/images/updates/github-contributions-2025-thumb.webp"
                   data-full-src="assets/images/updates/github-contributions-2025-full.webp"
-                  alt="A snapshot of my personal GitHub contribution activity and project statistics for the year 2025"
                   alt="GitHub contribution activity and project statistics for 2025"
                   data-caption="<strong>Contributions Overview</strong><br>A snapshot of my personal GitHub contribution activity and project statistics for the year 2025"
                   class="gallery-img"
@@ -7099,7 +7480,7 @@
                   ></a>
 
                   <a
-                    href="#"
+                    href="#book-the-ai-atlas"
                     onclick="jumpToCard('book-the-ai-atlas')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7162,7 +7543,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-bm2excel"
                     onclick="jumpToCard('project-bm2excel')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7215,7 +7596,7 @@
                     ><i class="fas fa-file-alt"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#insight-genetic-algorithms"
                     onclick="jumpToCard('insight-genetic-algorithms')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7276,7 +7657,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-macdirscope"
                     onclick="jumpToCard('project-macdirscope')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7329,7 +7710,7 @@
                     ><i class="fas fa-file-alt"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#insight-euler-identity"
                     onclick="jumpToCard('insight-euler-identity')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7384,7 +7765,7 @@
                     ><i class="fas fa-file-alt"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#insight-1001-ai-tools"
                     onclick="jumpToCard('insight-1001-ai-tools')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7452,7 +7833,7 @@
                   ></a>
 
                   <a
-                    href="#"
+                    href="#book-the-ai-atlas"
                     onclick="jumpToCard('book-the-ai-atlas')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7506,7 +7887,7 @@
                     ><i class="fas fa-file-alt"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#insight-the-ai-atlas-story"
                     onclick="jumpToCard('insight-the-ai-atlas-story')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7567,7 +7948,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-splitxl"
                     onclick="jumpToCard('project-splitxl')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7608,7 +7989,7 @@
               </div>
               <div class="gallery-meta">
                 <div class="gallery-title-row">
-                  <span href="#" class="gallery-title-link">CombineXL</span>
+                  <span class="gallery-title-link">CombineXL</span>
                 </div>
                 <div class="gallery-links-row">
                   <a
@@ -7628,7 +8009,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-combinexl"
                     onclick="jumpToCard('project-combinexl')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7689,7 +8070,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-voidfinder"
                     onclick="jumpToCard('project-voidfinder')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7750,7 +8131,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-bgone"
                     onclick="jumpToCard('project-bgone')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7811,7 +8192,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-netscapegen"
                     onclick="jumpToCard('project-netscapegen')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7872,7 +8253,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-hexpaint"
                     onclick="jumpToCard('project-hexpaint')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7933,7 +8314,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-folderforge"
                     onclick="jumpToCard('project-folderforge')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -7994,7 +8375,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-findercustodian"
                     onclick="jumpToCard('project-findercustodian')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -8055,7 +8436,7 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-pycleanse"
                     onclick="jumpToCard('project-pycleanse')"
                     class="matrix-link jump-btn"
                     title="More Details"
@@ -8115,8 +8496,68 @@
                     ><i class="fas fa-code"></i
                   ></a>
                   <a
-                    href="#"
+                    href="#project-shortcutlens"
                     onclick="jumpToCard('project-shortcutlens')"
+                    class="matrix-link jump-btn"
+                    title="More Details"
+                    ><i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="gallery-item"
+              data-title="dirunify"
+              data-type="open-source"
+              data-year="2027"
+            >
+              <div class="gallery-img-wrapper">
+                <div
+                  class="gallery-type-icon-badge gallery-zoom-badge"
+                  title="Click to Expand"
+                >
+                  <i class="fa-solid fa-expand"></i>
+                </div>
+                <div
+                  class="gallery-type-icon-badge code"
+                  title="Open Source Projects"
+                >
+                  <i class="fas fa-code"></i>
+                </div>
+                <img
+                  src="assets/images/projects/dirunify-thumb.webp"
+                  data-full-src="assets/images/projects/dirunify-full.webp"
+                  alt="DirUnify cross-platform folder consolidation, verification, and Undo utility"
+                  data-caption="<strong>DirUnify</strong><br>Bring scattered folders into one verified home! Consolidate directories with conflict protection, dual verification, deduplication, and persistent Undo rollback."
+                  class="gallery-img"
+                  onclick="openLightbox(this)"
+                />
+              </div>
+              <div class="gallery-meta">
+                <div class="gallery-title-row">
+                  <span class="gallery-title-link">DirUnify</span>
+                </div>
+                <div class="gallery-links-row">
+                  <a
+                    href="https://medium.com/@starosta/dirunify-merge-folders-mac-python-6b02a8489f2e"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="matrix-link medium"
+                    title="Read Article"
+                    ><i class="fas fa-file-alt"></i
+                  ></a>
+                  <a
+                    href="https://github.com/sztaroszta/DirUnify"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="matrix-link github"
+                    title="Source Code"
+                    ><i class="fas fa-code"></i
+                  ></a>
+                  <a
+                    href="#project-dirunify"
+                    onclick="jumpToCard('project-dirunify')"
                     class="matrix-link jump-btn"
                     title="More Details"
                     ><i class="fas fa-arrow-right"></i
@@ -8520,6 +8961,15 @@
                     >
                       <i class="fas fa-microscope"></i><span>ShortcutLens</span>
                     </div>
+
+                    <div
+                      class="analytics-carousel-card"
+                      data-category="code"
+                      data-year="2027"
+                      data-target="project-dirunify"
+                    >
+                      <i class="fas fa-code-merge"></i><span>DirUnify</span>
+                    </div>
                   </div>
 
                 </div>
@@ -8586,7 +9036,7 @@
 
               <div id="analytics-view-orbit">
                 <div class="analytics-orbit-container">
-                  <div class="analytics-hex-center" title="The Stack">
+                  <div class="analytics-hex-center">
                     <i class="fas fa-layer-group"></i>
                   </div>
                   <div id="analytics-planet-source" style="display: none">
@@ -8799,6 +9249,17 @@
                         ><span>ShortcutLens</span>
                       </div>
                     </div>
+
+                    <div
+                      class="planet"
+                      data-category="code"
+                      data-year="2027"
+                      data-target="project-dirunify"
+                    >
+                      <div class="analytics-planet-content">
+                        <i class="fas fa-code-merge"></i><span>DirUnify</span>
+                      </div>
+                    </div>
                   </div>
 
 
@@ -8966,17 +9427,18 @@
           target="_blank"
           rel="noopener noreferrer"
           >X</a
-        >
+        ><span class="footer-separator"> |</span>
+        <a href="/uk/" hreflang="uk" lang="uk">Українська</a>
       </nav>
 
       <p class="copyright">
         &copy;
+        <span id="copyright-year">2025</span>
         <script>
           const startYear = 2025;
           const currentYear = new Date().getFullYear();
-          document.write(
-            currentYear > startYear ? `${startYear}–${currentYear}` : startYear,
-          );
+          document.getElementById("copyright-year").textContent =
+            currentYear > startYear ? `${startYear}–${currentYear}` : startYear;
         </script>
         Vitalii Starosta
       </p>
@@ -9640,6 +10102,16 @@
             </svg>
           </button>
 
+          <a
+            href="/uk/"
+            hreflang="uk"
+            lang="uk"
+            class="settings-item lang-switch-btn"
+            style="--i: 1"
+            data-tooltip="Українська (UK)"
+            >UK</a
+          >
+
           <button
             class="settings-item reset-btn"
             onclick="resetAllAppFilters()"
@@ -9765,6 +10237,7 @@
                 <a
                   href="#about"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
                     switchView('about');
                   "
@@ -9879,14 +10352,17 @@
                 <a
                   href="#stream-lightbox"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
-                    openStreamOverlay();
+                    switchView('card');
+                    setTimeout(() => openStreamOverlay(), 50);
                   "
                   ><i class="fas fa-tv"></i> Stream L'box</a
                 >
                 <a
                   href="#registry-lightbox"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
                     switchView('matrix');
                     setTimeout(() => window.openTableLightbox(), 150);
@@ -9896,16 +10372,23 @@
                 <a
                   href="#media-lightbox"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
-                    document
-                      .getElementById('gallery-open-fullscreen-btn')
-                      .click();
+                    switchView('gallery');
+                    setTimeout(
+                      () =>
+                        document
+                          .getElementById('gallery-open-fullscreen-btn')
+                          .click(),
+                      100,
+                    );
                   "
                   ><i class="fas fa-panorama"></i> Media L'box</a
                 >
                 <a
                   href="#dashboard-lightbox"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
                     switchView('analytics');
                     toggleAnalyticsFullscreen();
@@ -9929,25 +10412,25 @@
               <div class="mobile-submenu">
                 <a
                   href="#the-ai-atlas-section"
-                  onclick="mobileJump('the-ai-atlas-section')"
+                  onclick="event.preventDefault(); mobileJump('the-ai-atlas-section')"
                   ><i class="fas fa-star"></i> Featured</a
                 >
                 <a
                   href="#open-source-projects"
-                  onclick="mobileJump('open-source-projects')"
+                  onclick="event.preventDefault(); mobileJump('open-source-projects')"
                   ><i class="fas fa-code"></i> Open Source Projects</a
                 >
                 <a
                   href="#articles-insights"
-                  onclick="mobileJump('articles-insights')"
+                  onclick="event.preventDefault(); mobileJump('articles-insights')"
                   ><i class="fas fa-newspaper"></i> Articles & Insights</a
                 >
                 <a
                   href="#digital-bookshelf"
-                  onclick="mobileJump('digital-bookshelf')"
+                  onclick="event.preventDefault(); mobileJump('digital-bookshelf')"
                   ><i class="fas fa-book"></i> Digital Bookshelf</a
                 >
-                <a href="#updates" onclick="mobileJump('updates')"
+                <a href="#updates" onclick="event.preventDefault(); mobileJump('updates')"
                   ><i class="fas fa-bullhorn"></i> Updates</a
                 >
               </div>
@@ -9968,6 +10451,7 @@
                 <a
                   href="#matrix"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
                     switchView('matrix');
                   "
@@ -9976,6 +10460,7 @@
                 <a
                   href="#matrix"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
                     switchView('matrix');
                     setTimeout(
@@ -9991,6 +10476,7 @@
                 <a
                   href="#matrix"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
                     switchView('matrix');
                     setTimeout(
@@ -10021,6 +10507,7 @@
                 <a
                   href="#gallery"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
                     switchView('gallery');
                     document.querySelector('[data-mode=\'grid\']').click();
@@ -10030,6 +10517,7 @@
                 <a
                   href="#gallery-metrics"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
                     switchView('gallery');
                     document.querySelector('[data-mode=\'metrics\']').click();
@@ -10039,6 +10527,7 @@
                 <a
                   href="#gallery-updates"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
                     switchView('gallery');
                     document.querySelector('[data-mode=\'updates\']').click();
@@ -10063,7 +10552,9 @@
                 <a
                   href="#analytics-carousel"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
+                    switchView('analytics');
                     switchAnalyticsView('carousel');
                   "
                   ><i class="fas fa-clone"></i> Carousel</a
@@ -10071,7 +10562,9 @@
                 <a
                   href="#analytics-orbit"
                   onclick="
+                    event.preventDefault();
                     toggleMobileMenu();
+                    switchView('analytics');
                     switchAnalyticsView('orbit');
                   "
                   ><i class="fas fa-atom"></i> Orbit</a
@@ -10098,11 +10591,15 @@
                 <a
                   href="#"
                   onclick="
+                    event.preventDefault();
                     resetAllAppFilters();
                     toggleMobileMenu();
                   "
                 >
                   <i class="fas fa-undo"></i> Reset All Filters
+                </a>
+                <a href="/uk/" hreflang="uk" lang="uk">
+                  <i class="fas fa-language"></i> Українська (UK)
                 </a>
               </div>
             </div>
